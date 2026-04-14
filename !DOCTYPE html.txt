@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AI Tools Hub</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #0f172a;
+      color: #fff;
+    }
+    header {
+      padding: 20px;
+      text-align: center;
+      background: #1e293b;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+    .container {
+      padding: 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .card {
+      background: #1e293b;
+      padding: 20px;
+      margin: 15px 0;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+    .card:hover {
+      transform: scale(1.02);
+    }
+    .button {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 15px;
+      background: #38bdf8;
+      color: #000;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #1e293b;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🚀 AI Tools Hub</h1>
+  <p>Discover the best AI tools to boost your productivity</p>
+</header>
+
+<div class="container">
+
+  <div class="card">
+    <h2>ChatGPT</h2>
+    <p>AI assistant for writing, coding, and learning anything faster.</p>
+    <a class="button" href="https://chat.openai.com" target="_blank">Try Now</a>
+  </div>
+
+  <div class="card">
+    <h2>Canva AI</h2>
+    <p>Create stunning designs, logos, and social media posts instantly.</p>
+    <a class="button" href="https://www.canva.com" target="_blank">Try Now</a>
+  </div>
+
+  <div class="card">
+    <h2>Notion AI</h2>
+    <p>Organize your life and generate notes, tasks, and documents.</p>
+    <a class="button" href="https://www.notion.so" target="_blank">Try Now</a>
+  </div>
+
+  <div class="card">
+    <h2>Jasper AI</h2>
+    <p>Write blog posts, ads, and content automatically with AI.</p>
+    <a class="button" href="#">Try Now</a>
+  </div>
+
+</div>
+
+<footer>
+  <p>© 2026 AI Tools Hub</p>
+</footer>
+
+</body>
+</html>
